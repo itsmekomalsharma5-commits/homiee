@@ -428,6 +428,29 @@ let currentSort = "featured";
 let cart = {};
 let revealObserver = null;
 
+const categoryImageMap = {
+  "Home Décor":
+    "https://images.pexels.com/photos/3965545/pexels-photo-3965545.jpeg?auto=compress&cs=tinysrgb&w=800",
+  Jewelry:
+    "https://images.pexels.com/photos/1158438/pexels-photo-1158438.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "Fabric & Sewing Crafts":
+    "https://images.pexels.com/photos/3738086/pexels-photo-3738086.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "Stationery & Paper Crafts":
+    "https://images.pexels.com/photos/3965470/pexels-photo-3965470.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "Bath & Body":
+    "https://images.pexels.com/photos/3738364/pexels-photo-3738364.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "Personalized Gifts":
+    "https://images.pexels.com/photos/5704417/pexels-photo-5704417.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "Kids & Toys":
+    "https://images.pexels.com/photos/3663031/pexels-photo-3663031.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "Eco-Friendly":
+    "https://images.pexels.com/photos/3738087/pexels-photo-3738087.jpeg?auto=compress&cs=tinysrgb&w=800",
+  Trending:
+    "https://images.pexels.com/photos/3738081/pexels-photo-3738081.jpeg?auto=compress&cs=tinysrgb&w=800",
+  default:
+    "https://images.pexels.com/photos/3965545/pexels-photo-3965545.jpeg?auto=compress&cs=tinysrgb&w=800",
+};
+
 // Helpers ------------------------------------------------------------------
 
 const formatPrice = (value) => `₹${value.toLocaleString("en-IN")}`;
@@ -513,9 +536,13 @@ function renderProducts() {
     .map((p) => {
       const isTrending = p.categories.includes("Trending");
       const tagText = p.tag || (isTrending ? "Trending" : "");
+      const primaryCategory = p.categories[0] || "default";
+      const imageUrl =
+        categoryImageMap[primaryCategory] ||
+        (isTrending ? categoryImageMap.Trending : categoryImageMap.default);
       return `
         <article class="product-card">
-          <div class="product-image">
+          <div class="product-image" style="background-image:url('${imageUrl}')">
             ${
               tagText
                 ? `<span class="product-tag">${tagText}</span>`
