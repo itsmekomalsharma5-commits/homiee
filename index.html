@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Homiee – Handmade Crafts &amp; Cozy Home Décor</title>
+    <meta
+      name="description"
+      content="Homiee – handmade, cozy, Pinterest-inspired crafts for your home. Soy candles, macramé, jewelry, stationery, eco-friendly goodies and more."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Nunito:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="nav-left">
+          <a href="#top" class="logo">
+            <span class="logo-mark">H</span>
+            <span class="logo-text">Homiee</span>
+          </a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links-wrapper">
+          <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li class="nav-dropdown">
+              <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+                Shop
+                <span class="chevron">⌄</span>
+              </button>
+              <div class="nav-dropdown-menu">
+                <button type="button" data-filter="all">All</button>
+                <button type="button" data-filter="Home Décor">Home Décor</button>
+                <button type="button" data-filter="Jewelry">Jewelry</button>
+                <button type="button" data-filter="Fabric &amp; Sewing Crafts">
+                  Fabric &amp; Sewing Crafts
+                </button>
+                <button
+                  type="button"
+                  data-filter="Stationery &amp; Paper Crafts"
+                >
+                  Stationery &amp; Paper Crafts
+                </button>
+                <button type="button" data-filter="Bath &amp; Body">
+                  Bath &amp; Body
+                </button>
+                <button type="button" data-filter="Personalized Gifts">
+                  Personalized Gifts
+                </button>
+                <button type="button" data-filter="Kids &amp; Toys">
+                  Kids &amp; Toys
+                </button>
+                <button type="button" data-filter="Eco-Friendly">
+                  Eco-Friendly
+                </button>
+                <button type="button" data-filter="Trending">Trending</button>
+              </div>
+            </li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <div class="nav-search">
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search handmade magic..."
+                aria-label="Search products"
+              />
+            </div>
+            <button class="cart-button" type="button" aria-label="Open cart">
+              <svg
+                class="cart-icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6h15.3a1 1 0 0 1 .98 1.2l-1.5 7.5a2 2 0 0 1-1.96 1.6H8a2 2 0 0 1-1.95-1.55L4.2 3.8H2a1 1 0 1 1 0-2h3a1 1 0 0 1 .98.8L6.2 6Zm1.1 2 1.1 6.3h10.2l1.2-6.3H7.3Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span class="cart-count" id="cartCount">0</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section id="hero" class="hero">
+        <div class="hero-inner container">
+          <div class="hero-content">
+            <p class="eyebrow">Handmade • Cozy • Thoughtful</p>
+            <h1>Crafted with Love, Styled for Home.</h1>
+            <p class="hero-subtitle">
+              Homiee curates soft, soulful pieces that make every corner of your
+              home feel warm, lived‑in, and loved.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn primary-btn">Shop Now</a>
+              <a href="#about" class="btn ghost-btn">Our Story</a>
+            </div>
+            <div class="hero-highlights">
+              <span>Small‑batch &amp; handmade</span>
+              <span>Eco‑kind materials</span>
+              <span>Gift‑ready packaging</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card hero-main-image">
+              <div class="grain-layer"></div>
+              <div class="hero-tag">New: Crystal soy candles</div>
+            </div>
+            <div class="hero-stack">
+              <div class="hero-mini hero-mini-1">
+                <span>Boho décor</span>
+              </div>
+              <div class="hero-mini hero-mini-2">
+                <span>Minimalist jewelry</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories -->
+      <section id="categories" class="section categories">
+        <div class="section-header container">
+          <h2>Explore by Mood &amp; Making</h2>
+          <p>
+            Choose a category to gently filter the collection. Every piece is
+            designed to feel like home.
+          </p>
+        </div>
+        <div class="categories-grid container">
+          <button class="category-card active" data-category="all" type="button">
+            <h3>All Crafts</h3>
+            <p>Every handmade treasure in one view.</p>
+          </button>
+          <button class="category-card" data-category="Home Décor" type="button">
+            <h3>Home Décor</h3>
+            <p>Candles, macramé, wall art &amp; more.</p>
+          </button>
+          <button class="category-card" data-category="Jewelry" type="button">
+            <h3>Jewelry</h3>
+            <p>Soft shimmer, everyday glow.</p>
+          </button>
+          <button
+            class="category-card"
+            data-category="Fabric &amp; Sewing Crafts"
+            type="button"
+          >
+            <h3>Fabric &amp; Sewing</h3>
+            <p>Totes, scrunchies, quilts &amp; textiles.</p>
+          </button>
+          <button
+            class="category-card"
+            data-category="Stationery &amp; Paper Crafts"
+            type="button"
+          >
+            <h3>Stationery &amp; Paper</h3>
+            <p>Journals, cards, stickers &amp; prints.</p>
+          </button>
+          <button
+            class="category-card"
+            data-category="Bath &amp; Body"
+            type="button"
+          >
+            <h3>Bath &amp; Body</h3>
+            <p>Calm, small‑batch self‑care.</p>
+          </button>
+          <button
+            class="category-card"
+            data-category="Personalized Gifts"
+            type="button"
+          >
+            <h3>Personalized Gifts</h3>
+            <p>Names, memories &amp; custom art.</p>
+          </button>
+          <button
+            class="category-card"
+            data-category="Kids &amp; Toys"
+            type="button"
+          >
+            <h3>Kids &amp; Toys</h3>
+            <p>Playful, gentle companions.</p>
+          </button>
+          <button
+            class="category-card"
+            data-category="Eco-Friendly"
+            type="button"
+          >
+            <h3>Eco-Friendly</h3>
+            <p>Thoughtful, reusable essentials.</p>
+          </button>
+          <button class="category-card" data-category="Trending" type="button">
+            <h3>Trending</h3>
+            <p>Most‑loved, Pinterest‑style picks.</p>
+          </button>
+        </div>
+      </section>
+
+      <!-- Product Grid -->
+      <section id="products" class="section products">
+        <div class="section-header container products-header">
+          <div>
+            <h2>Handmade Pieces, Curated for You</h2>
+            <p>
+              Filter by category, search by name, or simply wander through the
+              grid and follow what feels cozy.
+            </p>
+          </div>
+          <div class="pill-filter">
+            <button class="pill active" data-sort="featured" type="button">
+              Featured
+            </button>
+            <button class="pill" data-sort="price-asc" type="button">
+              Price: Low to High
+            </button>
+            <button class="pill" data-sort="price-desc" type="button">
+              Price: High to Low
+            </button>
+          </div>
+        </div>
+
+        <div class="container">
+          <div id="productGrid" class="product-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about">
+        <div class="container about-inner">
+          <div class="about-text">
+            <h2>About Homiee</h2>
+            <p>
+              Homiee began at a tiny dining table, where late‑night cups of
+              chai, jars of beads, and rolls of fabric slowly took over every
+              chair. What started as gifts for friends turned into a cozy
+              corner of the internet for people who believe that the smallest
+              details make a space feel like home.
+            </p>
+            <p>
+              Every candle is hand‑poured, every stitch is intentional, every
+              illustration drawn with someone’s story in mind. We design with
+              soft pastels, warm textures, and a little bit of magic so that
+              your shelves, desks, and bedside tables feel like a moodboard you
+              get to live inside.
+            </p>
+            <p>
+              When you shop Homiee, you’re not just adding pretty things to a
+              cart—you’re collecting quiet rituals, thoughtful gifts, and
+              pieces that age with you.
+            </p>
+          </div>
+          <div class="about-card">
+            <p class="about-tagline">Handmade in small batches.</p>
+            <ul>
+              <li>Soft, Pinterest‑inspired home décor.</li>
+              <li>Carefully sourced, eco‑kind materials.</li>
+              <li>Gift‑wrapped options for every order.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Slider -->
+      <section id="testimonials" class="section testimonials">
+        <div class="section-header container">
+          <h2>What Our Homiee Lovers Say</h2>
+          <p>
+            Stories from cozy corners, freshly styled shelves, and homes that
+            now smell like vanilla and sage.
+          </p>
+        </div>
+        <div class="container">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p id="testimonialText"></p>
+            </div>
+            <div class="testimonial-meta">
+              <div>
+                <p id="testimonialName" class="testimonial-name"></p>
+                <p id="testimonialRole" class="testimonial-role"></p>
+              </div>
+              <div class="testimonial-controls">
+                <button
+                  id="prevTestimonial"
+                  type="button"
+                  aria-label="Previous testimonial"
+                >
+                  ←
+                </button>
+                <button
+                  id="nextTestimonial"
+                  type="button"
+                  aria-label="Next testimonial"
+                >
+                  →
+                </button>
+              </div>
+            </div>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section id="newsletter" class="section newsletter">
+        <div class="container newsletter-inner">
+          <div>
+            <h2>Stay in the Cozy Loop</h2>
+            <p>
+              Be the first to know about new drops, seasonal edits, and
+              slow‑made pieces that sell out fast.
+            </p>
+          </div>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <input
+              type="email"
+              id="newsletterEmail"
+              placeholder="your.email@homiee.co"
+              required
+            />
+            <button type="submit" class="btn primary-btn">Subscribe</button>
+            <p
+              id="newsletterMessage"
+              class="newsletter-message"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- Contact / Footer Top -->
+      <section id="contact" class="section contact">
+        <div class="container contact-inner">
+          <div>
+            <h2>Let’s Make Your Space Feel Like You</h2>
+            <p>
+              Questions about custom pieces, bulk gifting, or styling a room?
+              Write to us and we’ll help you curate the perfect set.
+            </p>
+            <ul class="contact-list">
+              <li>
+                Email:
+                <a href="mailto:hello@homiee.co">hello@homiee.co</a>
+              </li>
+              <li>
+                Instagram:
+                <a href="#" target="_blank" rel="noreferrer">@homiee.studio</a>
+              </li>
+              <li>Based in: A cozy home studio, India</li>
+            </ul>
+          </div>
+          <div class="contact-note">
+            <p>
+              We reply to most messages within 1–2 business days and love seeing
+              your styled corners. Tag us to be featured in our next edit.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <header class="cart-header">
+        <h2>Your Homiee Cart</h2>
+        <button id="closeCart" type="button" aria-label="Close cart">✕</button>
+      </header>
+      <div class="cart-body">
+        <div id="cartItems" class="cart-items"></div>
+        <p id="emptyCartMessage" class="empty-cart">
+          Your cart is feeling a little empty. Start with a candle?
+        </p>
+      </div>
+      <footer class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+        <button class="btn primary-btn cart-checkout" type="button">
+          Checkout (coming soon)
+        </button>
+      </footer>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-mark small">H</span>
+          <span class="logo-text">Homiee</span>
+          <p>Handmade crafts with a warm, lived‑in soul.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="#products">All Products</a></li>
+              <li><a href="#categories">Categories</a></li>
+              <li><a href="#newsletter">Gift Ideas</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>About</h4>
+            <ul>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <div class="social-row">
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <span>IG</span>
+              </a>
+              <a href="#" class="social-icon" aria-label="Pinterest">
+                <span>P</span>
+              </a>
+              <a href="#" class="social-icon" aria-label="Facebook">
+                <span>Fb</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © <span id="yearSpan"></span> Homiee. Crafted slowly, loved deeply.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
